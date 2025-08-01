@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Best Online Food Delivery Service in India | My OnlineMeal.com</title>
+   <link rel="stylesheet" media="screen and (max-width:1170px)" href="css/phone.css">
+   <style>
+      /*CSS Reset*/
+      * {
+         margin: 0;
+         padding: 0;
+      }
+
+      /* CSS Variables  */
+      :root {
+         --navbar-height: 59px;
+      }
+
+      /* Navigation Bar  */
+      #navbar {
+         display: flex;
+         align-items: center;
+         position: sticky;
+         top: 0px;
+
+
+      }
+
+      /* Navigation Bar Logo and Image  */
+      #logo {
+         margin: 10px 34px;
+
+      }
+
+      #logo img {
+         width: 82px;
+         margin: 3px 6px;
+         border-radius: 700px;
+      }
+
+      /* Navigation bar:List Styling  */
+      #navbar {
+         /* position:relative; */
+      }
+
+      #navbar ul {
+         display: flex;
+      }
+
+      #navbar::before {
+         content: "";
+         background-color: black;
+         position: absolute;
+         top: 0px;
+         left: 0px;
+         height: 100%;
+         z-index: -1;
+         opacity: 0.4;
+         width: 100%;
+      }
+
+      #navbar ul li {
+
+         list-style: none;
+         font-size: 1.3rem;
+      }
+
+      #navbar ul li a {
+         display: block;
+         padding: 3px 22px;
+         border-radius: 20px;
+         text-decoration: none;
+         color: white;
+      }
+
+      #navbar ul li a:hover {
+         color: black;
+         background-color: white;
+      }
+
+      /* Home section  */
+      #home {
+         display: flex;
+         flex-direction: column;
+         padding: 3px 200px;
+         height: 268px;
+         justify-content: center;
+         align-items: center;
+      }
+
+      #home::before {
+         content: "";
+         background: url('background.jpg') no-repeat center center/cover;
+         position: absolute;
+         height: 82%;
+         top: 0px;
+         left: 0px;
+         z-index: -1;
+         opacity: 0.89;
+         width: 100%;
+      }
+
+      #home h1 {
+         color: white;
+         text-align: center;
+      }
+
+      #home p {
+         color: white;
+         text-align: center;
+         font-size: 1.5rem;
+         font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      }
+
+      /* services section  */
+      #service-heading {
+         margin-top: 210px;
+      }
+
+      #services {
+
+         margin: 50px;
+         display:flex;
+      }
+
+      #services .box {
+         
+         border: 2px solid rgba(115, 57, 10, 0.858);
+         border-radius: 23px;
+         background: bisque;
+
+      }
+
+      #services .box img {
+         height: 160px;
+         margin: auto;
+         display: block;
+      }
+
+      #services .box p {
+         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
+
+      /* client section  */
+      #client-section {
+         height: 344px;
+      }
+
+      #client-section::before {
+         content: "";
+         position: absolute;
+         background: url('backgroundclients.jpg');
+         width: 1900px;
+         height: 54%;
+         z-index: -1;
+         opacity: 0.4;
+      }
+
+      .clients {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+      }
+
+      .client-item {
+         padding: 34px;
+
+      }
+
+      .clients img {
+         height: 124px;
+      }
+
+      /* Contact section  */
+      #contact h1 {
+         padding-top: 50px;
+      }
+
+      #contact {
+
+         position: relative;
+
+      }
+
+      #contact::before {
+         content: "";
+         position: absolute;
+         margin-top: 45px;
+
+         width: 100%;
+         height: 91%;
+         z-index: -1;
+         opacity: 0.4;
+         background: url('https://media.istockphoto.com/id/1308052781/photo/hand-of-businessman-holding-mobile-smartphone-with-icon-customer-support-concept-copy-space.webp?s=2048x2048&w=is&k=20&c=MmcSl12zTwr4yj_Lax0WkWILthsouSmwGMn-aRMgjHI=') no-repeat center center/cover;
+      }
+
+      footer {
+         background-color: black;
+         color: white;
+      }
+
+      #contact-box {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         padding-bottom: 15px;
+      }
+
+      #contact-box input,
+      #contact-box textarea {
+         border-radius: 9px;
+         font-size: 1.1rem;
+         width: 100%;
+         padding: 0.5rem;
+      }
+
+      #contact-box form {
+         width: 40%;
+      }
+
+      #contact-box label {
+         font-size: 1.3rem;
+      }
+
+      /* Utility classes  */
+      .h-primary {
+         font-size: 3.8rem;
+         padding: 12px;
+      }
+
+      .h-secondary {
+         font-size: 2.8rem;
+         padding: 12px;
+      }
+
+      .btn {
+         padding: 6px 20px;
+         border: 2px solid white;
+         background-color: brown;
+         color: white;
+         margin: 7px;
+         border-radius: 5px;
+         font-size: 1.5rem;
+         cursor: pointer;
+      }
+
+      .center {
+         text-align: center;
+      }
+   </style>
+</head>
+
+<body>
+   <nav id="navbar">
+      <div id="logo">
+         <img src="food_logo.jpg" alt="MyOnlineMeal.com">
+      </div>
+      <ul>
+         <li class="item"><a href="#home">Home</a></li>
+         <li class="item"><a href="#client-section">Our Clients</a></li>
+         <li class="item"><a href="#services">Services</a></li>
+         <li class="item"><a href="#contact">Contact Us</a></li>
+      </ul>
+   </nav>
+   <section id="home">
+      <h1 class="h-primary">Welcome to MyOnlineMeal</h1>
+      <p>Lorem ipsum dolor sit amet consectetur, adi animi consectetur?</p>
+      <p>Lorem ipsum dolor sit ameeattatis dicta vitae nulla eveniet.</p>
+      <button class="btn">Order Now!</button>
+   </section>
+   <section class="services-container">
+      <h1 class="h-primary center" id="service-heading">
+         Our Services
+      </h1>
+      <div id="services">
+         <div class="box">
+            <img src="https://tse1.mm.bing.net/th?id=OIP.PmKINWPgmrYfLUtP4v2pHQHaEQ&pid=Api&P=0&h=180" alt="">
+            <h2 class="h-secondary center">Food Catering</h2>
+            <p class="center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias facilis praesentium
+               ratione eius recusandae nemo sunt dolorum, doloremque, rerum blanditiis itaque cupiditate ipsam earum
+               minima iusto adipisci enim. Cupiditate sequi id magnam et quisquam!</p>
+         </div>
+         <div id="services">
+            <div class="box">
+               <img src="https://tse4.mm.bing.net/th?id=OIP.-svZEga8U5-_mhgo-99iYQHaFj&pid=Api&P=0&h=180" alt="">
+               <h2 class="h-secondary center">Bulk Ordering</h2>
+               <p class="center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias facilis praesentium
+                  ratione eius recusandae nemo sunt dolorum, doloremque, rerum blanditiis itaque cupiditate ipsam earum
+                  minima iusto adipisci enim. Cupiditate sequi id magnam et quisquam!</p>
+            </div>
+            <div id="services">
+               <div class="box">
+                  <img src="https://tse3.mm.bing.net/th?id=OIP.sfLrc230gFGsRRvqy7ULLQHaFj&pid=Api&P=0&h=180" alt="">
+                  <h2 class="h-secondary center">Food Delivery</h2>
+                  <p class="center">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias facilis
+                     praesentium ratione eius recusandae nemo sunt dolorum, doloremque, rerum blanditiis itaque
+                     cupiditate ipsam earum minima iusto adipisci enim. Cupiditate sequi id magnam et quisquam!</p>
+               </div>
+
+            </div>
+   </section>
+   <section id="client-section">
+      <h1 class="h-primary center">Our Clients</h1>
+      <div class="clients">
+         <div class="client-item">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.gP-2IWf1D-bqyZFNgySjHwHaEK&pid=Api&P=0&h=180" alt="Our Client">
+         </div>
+         <div class="client-item">
+            <img src="https://tse3.mm.bing.net/th?id=OIP.7T3mERoOXwVQovkKj-VT9wHaHa&pid=Api&P=0&h=180" alt="Our Client">
+         </div>
+         <div class="client-item">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.huIc0Zd-Q2Rf6NslI7LBDgHaHa&pid=Api&P=0&h=180" alt="Our Client">
+         </div>
+         <div class="client-item">
+            <img src="https://tse3.mm.bing.net/th?id=OIP.wtSn3p3rDWnf9ZiBVt9wXwHaHa&pid=Api&P=0&h=180" alt="Our Client">
+         </div>
+      </div>
+   </section>
+   <section id="contact">
+      <h1 class="h-primary center">Contact Us</h1>
+      <div id="contact-box">
+
+         <form action="">
+            <div class="form-group">
+               <label for="name">Name:</label>
+               <input type="text" name="name" id="name" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+               <label for="email">Email:</label>
+               <input type="email" name="name" id="email" placeholder="Enter your Email">
+            </div>
+            <div class="form-group">
+               <label for="phone">Phone Number:</label>
+               <input type="text" name="name" id="phone" placeholder="Enter your phone no.">
+            </div>
+            <div class="form-group"></div>
+            <label for="message">Message:</label>
+            <textarea name="message" id="message" rows="10" cols="10"></textarea>
+      </div>
+      </div>
+      </form>
+   </section>
+   <footer>
+      <div class="center">
+         Copyright &copy;www.myOnlineMeal.com.All rights reserved!
+      </div>
+   </footer>
+</body>
+
+</html>
